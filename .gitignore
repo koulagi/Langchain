@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+.venv/
+
+# Secret API keys (Hugging Face, OpenAI, etc.)
+.env
+
+# Local vector database indexes & large data
+1.Langchain/3.4StoringintoDB/faiss_index
+1.Langchain/3.4StoringintoDB/chroma_index
+
+.vscode/
+demo.ts
+.vs/
